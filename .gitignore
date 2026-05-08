@@ -1,0 +1,93 @@
+# =============================================================
+# Datos sensibles de alumnos -- NUNCA commitear a GitHub
+# =============================================================
+# Base de datos local con informacion personal de alumnos
+mapa_alumnos.db
+mapa_alumnos.db-journal
+mapa_alumnos.db-wal
+mapa_alumnos.db-shm
+*.db
+
+# Carpeta con fotografias de alumnos
+fotos/
+
+# Respaldos de la base de datos
+*.db.bak
+*.db.backup
+
+# =============================================================
+# Entorno virtual de Python
+# =============================================================
+mapa_env/
+venv/
+env/
+.venv/
+
+# =============================================================
+# Archivos compilados de Python
+# =============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =============================================================
+# PyInstaller (resultados de compilar_exe.bat)
+# =============================================================
+build/
+dist/
+*.spec
+*.manifest
+
+# =============================================================
+# Editores e IDEs
+# =============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# =============================================================
+# Archivos del sistema operativo
+# =============================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+
+# =============================================================
+# Logs y archivos temporales
+# =============================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# =============================================================
+# Variables de entorno y secretos
+# =============================================================
+.env
+.env.local
+*.secret
+
+# =============================================================
+# Archivos de prueba/exploracion
+# =============================================================
+test_*.py
+prueba_*.py
+scratch/
